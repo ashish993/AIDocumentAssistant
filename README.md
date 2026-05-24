@@ -84,3 +84,6 @@ The Conversational Retrieval Chain is ideal for chatbots that track conversation
 4. **Response Generation**: Use retrieved data to generate answers with an LLM.  
 
 This architecture ensures accurate, context-aware responses to queries based on uploaded document content.
+
+## Contributing
+Pull requests are welcome. Please open an issue first to discuss any changes you would like to make.
